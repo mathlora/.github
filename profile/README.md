@@ -12,6 +12,7 @@
 
 ### 免费开放教育资源 / Open Educational Resources
 - **[middle-school-math-glossary-en-zh](https://github.com/mathlora/middle-school-math-glossary-en-zh)** — 美国初中（6–8 年级）与 AMC 8 中英双语数学词汇表（197 词条，含 Markdown、JSON、CSV）
+- **[us-middle-school-math-roadmap-zh](https://github.com/mathlora/us-middle-school-math-roadmap-zh)** — 美国初中数学 6–8 年级选课路线图、中美年级对照表与双语过渡指南（含 Excel 友好 CSV）
 
 ### 官方渠道 / Official Channels (`@mathlora`)
 - Website: [www.mathlora.com](https://www.mathlora.com/) | [中文主页](https://www.mathlora.com/zh/)
